@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Simulador académico — demostración</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>Portal de práctica académica</header>
+<div class="notice">DEMOSTRACIÓN · NO OFICIAL · DATOS Y CALIFICACIONES FICTICIOS</div>
+<main>
+<section id="expired" class="panel" hidden>
+<h1>Demostración finalizada</h1>
+<p>Esta muestra estaba habilitada únicamente el 10 de diciembre de 2026 (hora de Ciudad de México).</p>
+</section>
+<section id="login" class="panel login" hidden>
+<div class="symbol" aria-hidden="true">▤</div>
+<h1>Acceso de prueba</h1>
+<p class="muted">Simulador independiente, sin conexión a ningún sistema universitario.</p>
+<form id="form">
+<label for="user">Usuario de demostración</label>
+<input id="user" placeholder="DEMO2026" autocomplete="off" required>
+<label for="pass">Clave de demostración</label>
+<input id="pass" type="password" placeholder="Clave de prueba" autocomplete="off" required>
+<button>Acceder</button>
+<div class="error" id="error" role="alert">
+</div>
+</form>
+<p class="muted">Usuario: <b>DEMO2026</b> · Clave: <b>Demo123</b>
+</p>
+</section>
+<section id="menu" class="panel" hidden>
+<div class="topline">
+<h1>Menú principal — muestra</h1>
+<button id="logout">Salir</button>
+</div>
+<p class="muted">Sesión de demostración · Estudiante de ejemplo</p>
+<div class="menu"><span class="inactive">Información personal (no disponible)</span><span class="inactive">Servicios al alumno (no disponible)</span><span class="inactive">Código de conducta (no disponible)</span><span class="inactive">Ayuda (no disponible)</span>
+<button id="open">Boleta de calificaciones</button>
+</div>
+</section>
+<section id="grades" hidden>
+<div class="topline" style="margin-bottom:12px">
+<button id="back">Volver al menú</button>
+<button id="exit">Salir</button>
+</div>
+<div class="panel report">
+<div class="report-title">
+<div class="stamp">MUESTRA SIN VALIDEZ OFICIAL · CALIFICACIONES INVENTADAS</div>
+<h1>Boleta de calificaciones de ejemplo</h1>
+<div>Simulación académica · Otoño 2026</div>
+</div>
+<div class="meta">
+<div><b>Estudiante:</b> Persona ficticia</div>
+<div><b>Identificador:</b> DEMO2026</div>
+<div><b>Programa:</b> Licenciatura en Derecho</div>
+<div><b>Periodo:</b> Otoño 2026</div>
+</div>
+<div class="scroll">
+<table>
+<thead>
+<tr><th>NRC</th><th>Materia</th><th>Créd.</th><th>Cal. ficticia</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>36952</td><td>Personas y Familia</td><td>4</td><td>10</td>
+</tr>
+<tr><td>37059</td><td>Teoría de la Constitución</td><td>4</td><td>9</td>
+</tr>
+<tr><td>37156</td><td>Derecho Romano</td><td>4</td><td>10</td>
+</tr>
+<tr><td>20688</td><td>Inglés II</td><td>4</td><td>9</td>
+</tr>
+<tr><td>37207</td><td>Sistemas Jurídicos Contemporáneos</td><td>4</td><td>9</td>
+</tr>
+<tr><td>37505</td><td>Teoría General del Derecho</td><td>3</td><td>8</td>
+</tr>
+<tr><td>37016</td><td>Métodos y Técnicas de Investigación en Ciencias Jurídicas</td><td>4</td><td>10</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="summary"><span>Materias: 7</span><span>Créditos: 27</span><span>Promedio simple ficticio: 9.29</span>
+</div>
+<p class="stamp">EJERCICIO DE DISEÑO · NO ES UN HISTORIAL ACADÉMICO REAL</p>
+</div>
+</section>
+</main>
+<div class="footer">Prototipo de demostración. No transmite ni almacena los datos ingresados.</div>
+<script src="script.js" defer>
+</script>
+</body></html>
+
